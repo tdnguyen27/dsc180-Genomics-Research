@@ -62,8 +62,17 @@ data/
     └── 1000G.EUR.22.fam
 ```
 
-The dataset archive download link will be provided upon confirmation of redistribution permissions. Extract the archive into the repository root before running the analyses.
+The exact input datasets used in this project are available through the GitHub Release.
 
+**[Download input datasets (data.zip)](https://github.com/tdnguyen27/dsc180-Genomics-Research/releases/download/v1.0.0/data.zip)**
+
+To prepare the input data:
+
+1. Download `data.zip`.
+2. Extract the archive into the repository root.
+3. Verify that the extracted `data/` directory follows the structure shown above.
+
+The archive contains all 70 input files required for the analyses. Intermediate and generated computational outputs are not included and can be produced by running the analysis scripts.
 ## Software Requirements and Usage
 
 ### Requirements
