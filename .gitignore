@@ -1,0 +1,14 @@
+# RStudio and R session files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS system files
+.DS_Store
+
+# Input datasets
+data/
+
+# Intermediate and generated analysis files
+processed/
