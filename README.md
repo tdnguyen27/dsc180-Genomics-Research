@@ -144,3 +144,52 @@ Genome-wide height polygenic scores were calculated for 489 European reference i
 The repository separates input data, analytical code, and generated outputs to support reproducibility. The analysis scripts incorporate validation checks throughout their computational workflows.
 
 The build script provides a unified interface for executing the analyses. Full end-to-end execution through the build script in a fresh environment has not yet been independently verified.
+
+## AI Use and Contribution Statement
+
+Generative artificial intelligence was used as a collaborative learning and computational support tool throughout the development of this project. AI assistance was used alongside course materials, scientific literature, software documentation, and established computational tutorials, including the [PRS Tutorial](https://choishingwan.github.io/PRS-Tutorial/) by Choi et al. (2020).
+
+### Understanding Genomic Data Structures
+
+AI was used to develop an understanding of the genomic datasets utilized throughout this project, including:
+
+- Genotype data
+- Gene expression data
+- Gene annotation data
+- Genome-wide association study (GWAS) summary statistics
+
+This involved examining the structure, dimensions, and identifiers, as well as understanding how these datasets relate to one another. AI-assisted discussions also supported the development of appropriate data preprocessing, filtering, sample matching, and alignment procedures necessary for downstream analyses.
+
+### Computational Methodology and Code Development
+
+AI was used alongside established scientific literature, course guidelines, and computational tutorials to understand and implement the statistical and computational procedures underlying cis-expression quantitative trait locus (cis-eQTL) mapping and polygenic risk score (PRS) construction.
+
+AI assistance included:
+
+- Explaining the mathematical and statistical foundations of the methods.
+- Breaking down computational workflows into manageable steps.
+- Suggesting and refining code implementations.
+- Troubleshooting computational errors.
+- Discussing computational efficiency and scalability.
+- Assisting with the interpretation and validation of intermediate outputs.
+
+### Data Visualization and Exploratory Analysis
+
+AI was consulted to identify appropriate visualization techniques that aligned with the scientific objectives of the project. This involved discussing which statistical summaries, distributions, and graphical representations.
+
+### Repository Organization and Reproducibility
+
+AI was used to provide guidance on organizing the GitHub repository according to reproducible data science practices. This included recommendations regarding:
+
+- Repository and directory structures.
+- Separation of datasets, analytical scripts, and generated outputs.
+- Management of file paths and software dependencies.
+- Documentation of computational workflows.
+- Instructions for reproducing the analyses.
+
+AI assistance was also used to organize and format repository documentation to improve accessibility and usability for other researchers.
+
+
+
+
+
